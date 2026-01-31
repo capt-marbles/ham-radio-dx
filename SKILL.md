@@ -164,12 +164,36 @@ Common DX frequencies:
 - **State Tracking:** `/tmp/dx-monitor-state.json`
 - **Dependencies:** Python 3.6+ (stdlib only)
 
+## 🤖 NEW: AI-Enhanced Mode
+
+**Propagation prediction + DXCC filtering now available!**
+
+```bash
+# Setup your station (one time)
+python3 dx-ai-enhanced.py setup
+
+# Watch for workable DX with AI scoring
+python3 dx-ai-enhanced.py watch
+```
+
+**Features:**
+- ✨ Propagation workability scoring (0-100%)
+- 🎯 Filters by YOUR needed DXCC
+- 📊 Smart scoring: rarity + workability + your needs
+- 🚨 High-priority alerts for excellent spots
+- ⚙️ Personalized to your QTH, power, antenna
+
+See [README-AI.md](README-AI.md) for full documentation.
+
+---
+
 ## Future Ideas
 
-- Band-specific filtering
-- DXCC entity tracking
-- Propagation prediction integration
-- Log integration (check if you need that one)
+- ~~DXCC entity tracking~~ ✅ DONE (AI mode)
+- ~~Propagation prediction integration~~ ✅ DONE (AI mode)
+- Real-time solar data API
+- ML model trained on historical QSO data
+- Log integration (auto-populate worked DXCC)
 - Contest mode (filter contest stations)
 - FT8/FT4 integration via PSKReporter
 
